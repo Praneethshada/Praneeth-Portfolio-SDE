@@ -307,7 +307,7 @@ window.PORTFOLIO = {
       {
         name: "Databases & Tools",
         icon: "fa-solid fa-database",
-        items: ["MySQL", "PostgreSQL", "MongoDB", "SQLite", "Git", "GitHub", "Linux", "Shell Scripting"],
+        items: ["MySQL", "PostgreSQL", "MongoDB", "Git", "GitHub", "Linux", "Shell Scripting"],
       },
       {
         name: "CS Fundamentals",
