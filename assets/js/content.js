@@ -297,7 +297,7 @@ window.PORTFOLIO = {
       {
         name: "Frameworks & Web",
         icon: "fa-solid fa-server",
-        items: ["Spring Boot", "Node.js", "Express", "FastAPI", "REST APIs", "React", "Redux Toolkit", "HTML & CSS", "Streamlit"],
+        items: ["Spring Boot", "Node.js", "Express", "REST APIs", "React", "Redux Toolkit", "HTML & CSS", "Streamlit"],
       },
       {
         name: "AI & Machine Learning",
